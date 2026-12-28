@@ -1,0 +1,62 @@
+local Scripts = {
+    -- vd
+	[6739698191] = "https://shieldelaina.my.id/l/scr_91043836bc7c",
+    -- animepixellegend
+	[10774764208] = "https://shieldelaina.my.id/l/scr_c8ed2cd6580f",
+    -- 99 night
+	[7326934954] = "https://shieldelaina.my.id/l/scr_cd297be817f5",
+    -- blade ball
+	[13772394625] = "https://shieldelaina.my.id/l/scr_33e1d218383a",
+    -- blox fruit
+	[2753915549] = "https://shieldelaina.my.id/l/scr_4b8fe9668cea",
+	[4442272183] = "https://shieldelaina.my.id/l/scr_4b8fe9668cea",
+	[7449423635] = "https://shieldelaina.my.id/l/scr_4b8fe9668cea",
+	[994732206] = "https://shieldelaina.my.id/l/scr_4b8fe9668cea",
+	-- fish it
+	[6701277882] = "https://shieldelaina.my.id/l/scr_60abaa2877c0",
+	-- LAE
+	[8178086002] = "https://shieldelaina.my.id/l/scr_20cad871d38a",
+	-- Eleons
+	[10066492989] = "https://shieldelaina.my.id/l/scr_add99b40550e",
+	-- Road To Area 51
+	[10776816185] = "https://shieldelaina.my.id/l/scr_bfb1fd0dfb1a",
+	-- Ojol Simulator
+	[10777359837] = "https://shieldelaina.my.id/l/scr_6252ee13bd7f",
+	-- Fisch
+	[5750914919] = "https://shieldelaina.my.id/l/scr_d724d6e28b04",
+	
+}
+local UniversalUrl = "https://shieldelaina.my.id/l/scr_0eb255ec5c10"
+
+local baseUrl = Scripts[game.PlaceId] or Scripts[game.GameId]
+local targetUrl = baseUrl or UniversalUrl
+
+if baseUrl then
+	print("[Loader] Game terdeteksi! Memuat script...")
+else
+	print("[Loader] Game khusus tidak terdeteksi, memuat script Universal...")
+end
+
+local src = nil
+local fetched = false
+task.spawn(function()
+	src = game:HttpGet(targetUrl, true)
+	fetched = true
+end)
+local t0 = os.clock()
+while not fetched and os.clock() - t0 < 15 do
+	task.wait(0.03)
+end
+
+if type(src) ~= "string" or #src == 0 then
+	warn("[Loader] Gagal mengunduh script dari server.")
+	return
+end
+
+local chunk, compileErr = loadstring(src)
+if type(chunk) ~= "function" then
+	warn("[Loader] Gagal compile script: " .. tostring(compileErr))
+	return
+end
+
+chunk()
