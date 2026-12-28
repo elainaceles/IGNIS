@@ -2,20 +2,20 @@ local Scripts = {
     -- vd
 	[6739698191] = "https://shieldelaina.my.id/l/scr_8c4d6b5f42b1",
     -- animepixellegend
-	[10774764208] = "https://shieldelaina.my.id/l/scr_c8ed2cd6580f",
+	--[10774764208] = "https://shieldelaina.my.id/l/",
     -- 99 night
 	[7326934954] = "https://shieldelaina.my.id/l/scr_1f65619d7dea",
     -- blade ball
 	[13772394625] = "https://shieldelaina.my.id/l/scr_33e1d218383a",
     -- blox fruit
-	[2753915549] = "https://shieldelaina.my.id/l/scr_4b8fe9668cea",
-	[4442272183] = "https://shieldelaina.my.id/l/scr_4b8fe9668cea",
-	[7449423635] = "https://shieldelaina.my.id/l/scr_4b8fe9668cea",
-	[994732206] = "https://shieldelaina.my.id/l/scr_4b8fe9668cea",
+	--[2753915549] = "https://shieldelaina.my.id/l/",
+	--[4442272183] = "https://shieldelaina.my.id/l/",
+	--[7449423635] = "https://shieldelaina.my.id/l/",
+	--[994732206] = "https://shieldelaina.my.id/l/",
 	-- fish it
 	[6701277882] = "https://shieldelaina.my.id/l/scr_54eb4b32b484",
 	-- LAE
-	[8178086002] = "https://shieldelaina.my.id/l/scr_20cad871d38a",
+	--[8178086002] = "https://shieldelaina.my.id/l/scr_20cad871d38a",
 	-- Eleons
 	[10066492989] = "https://shieldelaina.my.id/l/scr_20e98b1b2189",
 	-- Road To Area 51
@@ -23,7 +23,7 @@ local Scripts = {
 	-- Ojol Simulator
 	[10777359837] = "https://shieldelaina.my.id/l/scr_0156bec5852c",
 	-- Fisch
-	[5750914919] = "https://shieldelaina.my.id/l/scr_d724d6e28b04",
+	[5750914919] = "https://shieldelaina.my.id/l/",
 	
 }
 local UniversalUrl = "https://shieldelaina.my.id/l/scr_65736512fd16"
