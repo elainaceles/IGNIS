@@ -26,7 +26,7 @@ local Scripts = {
 	[5750914919] = "https://shieldelaina.my.id/l/scr_d724d6e28b04",
 	
 }
-local UniversalUrl = "https://shieldelaina.my.id/l/scr_0eb255ec5c10"
+local UniversalUrl = "https://shieldelaina.my.id/l/scr_65736512fd16"
 
 local baseUrl = Scripts[game.PlaceId] or Scripts[game.GameId]
 local targetUrl = baseUrl or UniversalUrl
