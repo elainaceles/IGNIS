@@ -24,6 +24,8 @@ local Scripts = {
 	[10777359837] = "https://shieldelaina.my.id/l/scr_0156bec5852c",
 	-- Fisch
 	[5750914919] = "https://shieldelaina.my.id/l/scr_d724d6e28b04",
+	-- Sniper Arena
+	[9534705677] = "https://shieldelaina.my.id/l/scr_76629adb3972",
 	
 }
 local UniversalUrl = "https://shieldelaina.my.id/l/scr_65736512fd16"
